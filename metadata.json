@@ -1,0 +1,6 @@
+{
+  "name": "Patitas Felices",
+  "description": "Una aplicación web interactiva para la gestión veterinaria, servicios de hospedería, paseos y estética de mascotas con panel de cliente y administrador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
